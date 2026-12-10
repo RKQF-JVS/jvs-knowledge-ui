@@ -161,7 +161,8 @@ https://github.com/RKQF-JVS/jvs-docker-compose/blob/master/readme.md
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
 
-<img width="266" height="362" alt="微信图片_20261109113305_84_98" src="https://github.com/user-attachments/assets/d78b00bc-9756-4493-bc61-fff40bf47008" />
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/314ac566-5a9a-4966-affd-b0583ca71e4a" />
+
 
 
 
